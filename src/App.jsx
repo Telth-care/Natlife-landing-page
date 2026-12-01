@@ -29,7 +29,6 @@ function Hero() {
       <img src={image('image-02.webp')} alt="Illustrative group of women with fresh farm produce" />
       <div className="mobile-mission"><span className="tag">Our journey towards establishing</span><div className="mission-number">10,000</div><h2>Village women-led start-ups</h2><p>Imagine a woman in an Indian village turning her family's traditional millet recipes into a business of her own. With training, quality assurance, traceability and market access, her knowledge could create livelihoods for other women in her community.</p><p className="mission-motto">When she grows, her village grows. When her village grows, a nation grows.</p><a className="btn" href="#women">Discover our mission →</a></div>
     </div>
-    <div className="hero-caption">Illustrative story: Laxmi is a fictional example, not a verified Natlife beneficiary. AI-generated imagery. 10,000 enterprises is our mission target, not an achieved milestone. Proposed not-for-profit initiative.</div>
   </section>;
 }
 
@@ -132,5 +131,22 @@ function Footer() {
 }
 
 export default function App() {
-  return <><Header /><main><Hero /><BrandEcosystem /><Passport /><TraceLookup /><FoodShowcase /><Mission /><Women /><Standards /><Nature /><Trade /><Governance /><Partners /></main><Footer /></>;
-}
+  return <>
+    <Header />
+    <main>
+    <Hero />
+    <BrandEcosystem />
+    <Passport />
+    <TraceLookup />
+    <FoodShowcase />
+    <Mission />
+    <Women />
+    <Standards />
+    <Nature />
+    <Trade />
+    <Governance />
+    <Partners />
+    </main>
+  <Footer />
+</>
+}   
